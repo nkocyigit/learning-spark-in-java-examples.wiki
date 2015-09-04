@@ -21,4 +21,7 @@ dimensionality reduction: singular value decomposition (SVD), principal componen
 feature extraction and transformation
 optimization primitives: stochastic gradient descent, limited-memory BFGS (L-BFGS)[1]
 
+### GraphX
+GraphX is a distributed graph processing framework on top of Spark. It provides an API for expressing graph computation that can model the Pregel abstraction. It also provides an optimized runtime for this abstraction.[1]
+
 [1] [https://en.wikipedia.org/wiki/Apache_Spark](https://en.wikipedia.org/wiki/Apache_Spark)
